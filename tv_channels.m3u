@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="http://ragnarokserve.com:847/xmltv.php?username=TDSDHFRHA7&password=8P5GHZYJMF"
 #EXTINF:-1 tvg-id="" tvg-name="ESPN PLUS 000:" tvg-logo="https://turbostarz.xyz/logos/tv-master/countries/united-states/espn-plus-us.png" group-title="ESPN+",ESPN PLUS 000:
 http://ragnarokserve.com:847/TDSDHFRHA7/8P5GHZYJMF/55893
 #EXTINF:-1 tvg-id="1.espn" tvg-name="ESPN PLUS 001:" tvg-logo="https://turbostarz.xyz/logos/tv-master/countries/united-states/espn-plus-us.png" group-title="ESPN+",ESPN PLUS 001:
@@ -3253,3 +3253,4 @@ http://ragnarokserve.com:847/TDSDHFRHA7/8P5GHZYJMF/2959
 http://ragnarokserve.com:847/TDSDHFRHA7/8P5GHZYJMF/2958
 #EXTINF:-1 tvg-id="yesnetwork.us" tvg-name="USA: YES Network" tvg-logo="https://turbostarz.xyz/logos/tv-master/countries/united-states/yes-network-us.png" group-title="USA | Sports Networks",USA: YES Network
 http://ragnarokserve.com:847/TDSDHFRHA7/8P5GHZYJMF/11140
+
